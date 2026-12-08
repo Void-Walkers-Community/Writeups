@@ -53,3 +53,7 @@ Solve time per instance ≈ 0.3 s (fpylll LLL + exact-rational enumeration).
 Exploit validated end-to-end against a local replica (challenge's own verify()
 returns works=True, stage="opening"), then run live.
 
+---
+* [🔙 Back to Cryptography Directory](../)
+* [🔙 Back to Cryptography Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
