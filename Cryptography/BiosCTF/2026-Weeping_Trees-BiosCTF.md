@@ -504,4 +504,7 @@ Minimal reproduction order:
 bi0sCTF{h4s_i7_b33n_s0_l0ng_ymir}
 ```
 
-
+---
+* [🔙 Back to Cryptography Directory](../)
+* [🔙 Back to Cryptography Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
