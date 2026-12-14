@@ -140,3 +140,7 @@ The exe passes `0x11223344` and `0x85ebca6b`, which select the decoy in my analy
 - Count unreachable table entries. If a chain leaves a large share of the table unused, there is probably a second program.
 - A flag-shaped answer should carry the flag wrapper. If it doesn't, keep looking.
 
+---
+* [🔙 Back to Reverse Engineering Directory](../)
+* [🔙 Back to Rev Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
