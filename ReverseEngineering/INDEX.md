@@ -41,6 +41,7 @@
 |37| 2026-11-20 | **GlacierCTF** | Flagchecker | [View Logs](./GlacierCTF/2026-Flagchecker-GlacierCTF.md) | [Saber](https://github.com/BO-Saber) |
 |38| 2026-11-21 | **GlacierCTF** | Frostgate License Manager | [View Logs](./GlacierCTF/2026-Frostgate_License_Manager-GlacierCTF.md) | BlackCipherX  |
 |39| 2026-11-21 | **GlacierCTF** | Mircosoft | [View Logs](./GlacierCTF/2026-Mircosoft-GlacierCTF.md) | BlackCipherX  |
+|40| 2026-12-06 | **Bios CTF** | Dream Away  | [View Logs](./BiosCTF/2026-Dream_Away-BiosCTF.md) | [Saber](https://github.com/BO-Saber) | 
 
 ---
 * [🔙 Back to Rev Directory](../ReverseEngineering)
