@@ -32,3 +32,8 @@ splitting S in half every step). Total: ~75 requests out of the 300 budget.
 Final one-query verification: (?=<full guess>)(?:[0-9a-f]|.)*! blows up only if
 the entire 18-char guess is correct — it passed (98 ms), then
 POST /submit {"guess": "327c433c883379e4eb"} returned the flag.
+
+---
+* [🔙 Back to Miscallaneous Directory](../)
+* [🔙 Back to Miscellaneous Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
