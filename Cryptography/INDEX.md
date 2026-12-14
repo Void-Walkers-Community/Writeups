@@ -65,6 +65,7 @@
 |54| 2026-11-22 | **Glacier CTF** | Decipher Stage 1 | [View Logs](./GlacierCTF/2026-Decipher_Stage_2-GlacierCTF.md) | BlackCipherX |
 |55| 2026-12-06 | **Bios CTF** |Through the Gates | [View Logs](./BiosCTF/2026-Through_The_Gates-BiosCTF.md) | Tom4Hawk |
 |56| 2026-12-06 | **Bios CTF** | Weeping Trees | [View Logs](./BiosCTF/2026-Weeping_Trees-BiosCTF.md) | [Hackerayu](https://github.com/Hackearyu1) | 
+|57| 2026-12-06 | **Bios CTF** | Frostyy| [View Logs](./BiosCTF/2026-Frostyy-BiosCTF.md) | [Saber](https://github.com/BO-Saber) |
 
 ---
 * [🔙 Back to Crypto Directory](../Cryptography)
