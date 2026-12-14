@@ -159,3 +159,8 @@ It matches the required format `^bi0sCTF{[a-zA-Z0-9_]+}$`.
 
 Derive the Schnorr blinders over the full field size (e.g. `HKDF(seed, 32, …)` → 256 bits, reduced mod `q`), so the HNP no longer has a usable short-unknown bias. Alternatively, use deterministic nonces derived from the secret and message (RFC 6979 style) so no short random blinder exists at all.
 
+
+---
+* [🔙 Back to Cryptography Directory](../)
+* [🔙 Back to Cryptography Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
