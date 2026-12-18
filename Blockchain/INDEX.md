@@ -11,6 +11,7 @@
 |7| 2026-11-14 | **Platypwn** | PlatyPals | [View Logs](./Platypwn/2026-PlatyPals-Platypwn.md) | [Saber](https://github.com/BO-Saber) |
 |8| 2026-11-14 | **Platypwn** | Referral Program | [View Logs](./Platypwn/2026-Referral_Program-Platypwn.md) | [Saber](https://github.com/BO-Saber) |
 |9| 2026-11-14 | **Platypwn** | Youre not my type | [View Logs](./Platypwn/2026-Youre_not_My_Type-Platypwn.md) | [Saber](https://github.com/BO-Saber) |
+|10| 2026-12-06 | **BiosCTF** | Clash Of Bandit| [View Logs](./BiosCTF/2026-Clash_Of_Bandit-BiosCTF.md) | [Saber](https://github.com/BO-Saber) |
 
 ---
 * [🔙 Back to Blockchain Directory](../Blockchain)
