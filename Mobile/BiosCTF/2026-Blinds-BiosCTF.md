@@ -150,3 +150,7 @@ bi0s{ly1ng_ey3s_  +  ly1ng_n4t1v3_plt_1n_4ndr01d}
 - Native hooks on libc functions can silently change what "standard" calls do, so read the hook before trusting the call.
 - A flag with a wrong prefix (`bios{...}`) is a decoy.
 
+---
+* [🔙 Back to Mobile Directory](../)
+* [🔙 Back to mobile Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
