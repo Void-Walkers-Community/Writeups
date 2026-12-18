@@ -8,3 +8,7 @@ In `001.BIN`, the first GPS position was **13.0542, 80.2837**, which rounds to *
 
 An unsaved Windows Notepad tab under `AppData/Local/Packages/Microsoft.WindowsNotepad_8wekyb3d8bbwe/LocalState/TabState` contained the interrupted ground-station note: **192.168.56.110:14550**. Submitting these findings returned the flag above.
 
+---
+* [🔙 Back to GeneralSkills Directory](../)
+* [🔙 Back to GeneralSkills Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
