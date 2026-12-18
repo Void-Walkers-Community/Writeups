@@ -200,3 +200,7 @@ FLAG: bi0s{t1ck_t0ck_sch3dul3r!}
 
 `bi0s{t1ck_t0ck_sch3dul3r!}` 
 
+---
+* [🔙 Back to Hardware Directory](../)
+* [🔙 Back to Hardware Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
