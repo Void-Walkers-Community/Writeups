@@ -148,3 +148,7 @@ bi0s{CL0V3R_t1m3_st0ps_4_n0_0n3}
 * The key chain was self-checking (GCM tag, then SQLCipher page HMACs), so each step could be verified before moving on.
 * The `mirror` ward is a decoy, so use the ward the app actually queries.
 
+---
+* [🔙 Back to Mobile Directory](../)
+* [🔙 Back to mobile Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
