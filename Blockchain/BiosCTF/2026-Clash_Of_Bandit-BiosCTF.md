@@ -45,3 +45,8 @@ The exploit transaction succeeded, emptied the treasury, and made `isSolved()` r
 
 **Flag:** `bi0sctf{3z_us3r_3sc4L473_3x3cu70r_c0ll1510nr33n7rY}` 
 
+
+---
+* [🔙 Back to Blockchain Directory](../)
+* [🔙 Back to Blockchain Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
