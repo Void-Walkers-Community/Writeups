@@ -30,6 +30,8 @@
 |26| 2026-11-14 | **h4ckc0n** | Hidden In Plain Sight | [View Logs](./h4ckc0n/2026-Hidden_In_Plain_Sight-h4ckc0n.md) | Tom4Hawk |
 |27| 2026-11-15| **h4ckc0n** | Sanity Check | [View Logs](./h4ckc0n/2026-Sanity_Check-h4ckc0n.md) | [Saber](https://github.com/BO-Saber) |
 |28| 2026-11-15| **h4ckc0n** | Read the Rules | [View Logs](./h4ckc0n/2026-Read_the_Rules-h4ckc0n.md) | [Hackerayu](https://github.com/Hackearyu1) |
+|28| 2026-12-06| **BiosCTF** | Fl!t | [View Logs](./BiosCTF/2026-Fl!t-BiosCTF.md) | [Saber](https://github.com/BO-Saber) |
+
 
 ---
 * [🔙 Back to General Skill Directory](../GeneralSkills)
