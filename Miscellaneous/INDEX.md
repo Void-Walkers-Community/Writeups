@@ -51,6 +51,7 @@
 |45| 2026-11-21 | **Glacier CTF** | Orbital Privacy Screwer | [View Logs](./GlacierCTF/2026-Orbital_Privacy_Screwer-GlacierCTF.md) | Tom4Hawk | 
 |46| 2026-11-21 | **Glacier CTF** | Cold Storage | [View Logs](./GlacierCTF/2026-Cold_Storage-GlacierCTF.md) | Tom4Hawk | 
 |47| 2026-12-06 | **BiosCTF** | The Waiting Game | [View Logs](./BiosCTF/2026-The_Waiting_Game-BiosCTF.md) | Tom4Hawk |  
+|48| 2026-12-06 | **Bios CTF** | ReportForge | [View Logs](./BiosCTF/2026-ReportForge-BiosCTF.md) | [Hackerayu](https://github.com/Hackearyu1) | 
 
 ---
 * [🔙 Back to Miscellaneous Directory](../Miscellaneous)
