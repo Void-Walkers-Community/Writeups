@@ -1,28 +1,34 @@
-Layer Cake
+# Layer Cake (Easy): writeup
 
-Flag: 0xV01D{w31gh_th3_cr0wn}
+**Flag:** `0xV01D{w31gh_th3_cr0wn}`
 
-Problem
+## Challenge
 
-Five operations (each used once) were used to wrap up a message – but we do not know the order in which they were applied.
+A closing note was wrapped with five moves, each used once, in an unknown order:
 
-Operation    Unknown   Reverse Reverse     –         reverse Swap        –         swap Rotate left  non-zero  rotate right (same amount) Shift        1-25      shift back (same amount) Weave       –         even then odd indexed chars
+| Move | Unknown | Inverse |
+|---|---|---|
+| Reverse | none | reverse again |
+| Swap adjacent pairs | none | swap again |
+| Rotate left | amount (nonzero) | rotate right by the same amount |
+| Shift letters | 1 to 25 | shift back by the same amount |
+| Weave halves | none | even-indexed characters, then odd-indexed |
 
-We are given ‘cake.txt’ (the wrapped message) and ‘manifest.txt’ (the checksums for the original and post-each-layer messages). Both checksums are given as ‘length:sum:weighted_sum’ where sum and weighted_sum are taken modulo 99991.
+We get the wrapped note (`cake.txt`) and a reading for the original text and after each layer (`manifest.txt`). Each reading is `length:sum:weighted_sum`, with both sums modulo 99991.
 
-Method
+## Approach
 
-Starting with the last message, we attempt (for each unused operation – and all rotation/shift values where appropriate) its reverse operation. We retain an option only if its checksums correspond to the ‘manifest’ for the prior layer.
+Start from the final text and work backwards. At each layer, try the inverse of every unused move, including all rotation and shift amounts. Keep a candidate only if its reading matches the manifest entry for the previous layer.
 
-At most 3 operations, 95 rotations and 25 shifts give 123 options per layer.
+The search is tiny: at most 3 fixed moves, 95 rotations and 25 shifts, or 123 candidates per step.
 
-As mentioned above, plain sum does not take into account the order of characters – hence it only changes when performing a letter shift. Between layers 3 and 4, the plain sum changed from 6977 to 7119 – therefore the 4th operation was a letter shift. Position-based weighted sum is used to distinguish between the re-arrangement operations.
+The plain sum ignores character order, so it only changes at the letter shift. It goes from 6977 to 7119 between layers 3 and 4, so the shift was the fourth move. The position-weighted sum tells the reordering moves apart.
 
-Note that ‘cake.txt’ starts with a space (which is included in the message). Only remove the final newline from ‘cake.txt’.
+One pitfall: `cake.txt` begins with a space, which counts. Strip only the trailing newline.
 
-Program
+## Solver
 
-Execute the program in the directory containing ‘cake.txt’ and ‘manifest.txt’.
+Run it in the folder containing `cake.txt` and `manifest.txt`.
 
 ```python
 def weigh(t):
@@ -72,10 +78,9 @@ assert weigh(cake) == readings[-1]
 solve(cake, len(readings) - 1, [])
 ```
 
+## Output
 
-Output
-
-For each operation (and associated value where applicable), the program outputs the message following application of that operation.
+Each line shows a move, its amount if any, and the text after applying it.
 
 ```text
 weave  'CHOEN GFRLAATGU LIAST I0OxNVS0 1BDA{KwE3R1 gThH_Et hC3O_UcNrT0EwRn }I SS ECRLVEEA NI TA NWDA RTM'
@@ -86,15 +91,14 @@ reverse  ' WRFLEWLQC RPYSZXNCEL HO YELT  YPLGPCWPND  D}Ty hC0PcEnY_F3ZsNe _PsSrE
 note: 'CONGRATULATIONS BAKER THE COUNTER IS CLEAN AND THE FLAG IS 0xV01D{w31gh_th3_cr0wn} SERVE IT WARM'
 ```
 
+## Solution
 
-Solution
+Order of wrapping: weave, rotate left 17, swap pairs, shift 11, reverse.
 
-Operations (in order) used to wrap up the message: weave, rotate-left-17, swap, shift-11 and reverse.
+The recovered note:
 
-Recovered message:
+> CONGRATULATIONS BAKER THE COUNTER IS CLEAN AND THE FLAG IS 0xV01D{w31gh_th3_cr0wn} SERVE IT WARM
 
-CONGRATULATIONS BAKER THE COUNTER IS CLEAN AND THE FLAG IS 0xV01D{w31gh_th3_cr0wn} SERVE IT WARM
+## Takeaway
 
-Note
-
-Checksums were stored following each operation. Hence, each layer can be analysed separately and all possible orders and values do not have to be tested.
+Checksums recorded after every step let each layer be solved on its own, so there is no need to brute force all orders and amounts together.
