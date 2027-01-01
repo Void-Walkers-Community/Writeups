@@ -102,3 +102,8 @@ The recovered note:
 ## Takeaway
 
 Checksums recorded after every step let each layer be solved on its own, so there is no need to brute force all orders and amounts together.
+
+---
+* [🔙 Back to Cryptography Directory](../)
+* [🔙 Back to Cryptography Index Directory](../INDEX.md)
+* [🔙 Back to Main Directory](../../README.md)
