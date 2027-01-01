@@ -67,6 +67,20 @@
 |56| 2026-12-06 | **Bios CTF** | Weeping Trees | [View Logs](./BiosCTF/2026-Weeping_Trees-BiosCTF.md) | [Hackerayu](https://github.com/Hackearyu1) | 
 |57| 2026-12-06 | **Bios CTF** | Frostyy| [View Logs](./BiosCTF/2026-Frostyy-BiosCTF.md) | [Saber](https://github.com/BO-Saber) |
 |58| 2026-12-06 | **Bios CTF** | Board Of Directors  | [View Logs](./BiosCTF/2026-Board_Of_Directors-BiosCTF.md) | [Hackerayu](https://github.com/Hackearyu1) | 
+|59| 2026-12-31 | **0xV01D CTF** | Layer Cake | [View Logs](./0xV01D/2026-Layer_Cake-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|60| 2026-12-31 | **0xV01D CTF** | Clock Arithmetic | [View Logs](./0xV01D/2026-Clock_Arithmetic-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|61| 2026-12-31 | **0xV01D CTF** | Vending Machine| [View Logs](./0xV01D/2026-Vending_Machine-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|62| 2026-12-31 | **0xV01D CTF** | Lighthouse Keeper| [View Logs](./0xV01D/2026-LightHouse_Keeper-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|63| 2026-12-31 | **0xV01D CTF** | Glass Elevator | [View Logs](./0xV01D/2026-Glass_Elevator-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|64| 2026-12-31 | **0xV01D CTF** | Short Changed | [View Logs](./0xV01D/2026-Short_Changed-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|65| 2026-12-31 | **0xV01D CTF** | Nonce Upon A Time | [View Logs](./0xV01D/2026-Nonce_Upon_A_Time-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|66| 2026-12-31 | **0xV01D CTF** | Escrow at Low Tide | [View Logs](./0xV01D/2026-Escrow_at_Low_Tide-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|67| 2026-12-31 | **0xV01D CTF** | The Unreliable Archive| [View Logs](./0xV01D/2026-The_Unreliable_Archive-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|68| 2026-12-31 | **0xV01D CTF** | The Last Postmark | [View Logs](./0xV01D/2026-The_Last_Postmark-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|69| 2026-12-31 | **0xV01D CTF** | Quorum at Midnight | [View Logs](./0xV01D/2026-Quorum_at_Midnight-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|70| 2026-12-31 | **0xV01D CTF** | The Glass Relay | [View Logs](./0xV01D/2026-The_Glass_Relay-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|71| 2026-12-31 | **0xV01D CTF** | Passenger 625 | [View Logs](./0xV01D/2026-Passenger_625-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
+|72| 2026-12-31 | **0xV01D CTF** | The Salt Cathedral | [View Logs](./0xV01D/2026-The_Salt_Cathedral-0xV01D.md) | [Saber](https://github.com/BO-Saber) |
 
 ---
 * [🔙 Back to Crypto Directory](../Cryptography)
